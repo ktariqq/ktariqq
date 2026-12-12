@@ -64,3 +64,6 @@
 
 
 </div>
+
+
+<img src="output/bonsai-growth.gif" width="300" alt="my git-bonsai" align="right"/>
