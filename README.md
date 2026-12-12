@@ -12,7 +12,7 @@
 
 <!-- Top languages -->
 <!-- <img align="right" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ktariqq&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="150" alt="Top Languages" /> -->
-  <img src="output/bonsai-growth.gif" width="350" alt="my git-bonsai" align="right"/>
+  <img src="output/bonsai-growth.gif" width="500" alt="my git-bonsai" align="right"/>
 
 <!-- Skills -->
 <div align="left">
