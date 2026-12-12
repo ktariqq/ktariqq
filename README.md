@@ -1,6 +1,8 @@
 
 <!-- Top two graphs -->
 <div>
+  <img src="output/bonsai-growth.gif" width="300" alt="my git-bonsai" align="left"/>
+
   <img src="https://streak-stats.demolab.com/?user=ktariqq&theme=midnight-purple&hide_border=true" height="147" align="right" />
   <!-- <img src="https://github-readme-activity-graph.vercel.app/graph?username=ktariqq&theme=nightowl" height="147" align="left" /> -->
   <img align="right" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ktariqq&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="150" alt="Top Languages" />
@@ -66,4 +68,3 @@
 </div>
 
 
-<img src="output/bonsai-growth.gif" width="300" alt="my git-bonsai" align="right"/>
