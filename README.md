@@ -12,8 +12,6 @@
 <br clear="all" />
 <br>
 <img align="right" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ktariqq&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="147" alt="Top Languages" />
-  <img src="output/bonsai-growth.gif" width="200" alt="my git-bonsai" align="right"/>
-
 
 <!-- Top languages -->
 <!-- <img align="right" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ktariqq&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="150" alt="Top Languages" /> -->
@@ -66,7 +64,7 @@
 <img src="https://img.shields.io/badge/Docker-4A235A?style=for-the-badge&logo=docker&logoColor=white"/>
 <img src="https://img.shields.io/badge/Git-7D3C98?style=for-the-badge&logo=git&logoColor=white"/>
 
-
-
 </div>
+
+  <img src="output/bonsai-growth.gif" width="200" alt="my git-bonsai" align="right"/>
 
