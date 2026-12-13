@@ -1,9 +1,9 @@
 
 <!-- Top two graphs -->
 <div>
-    <img src="output/bonsai-growth.gif" width="110" alt="my git-bonsai" align="left"/>
-  <img src="https://streak-stats.demolab.com/?user=ktariqq&theme=midnight-purple&hide_border=true" height="145" alt="GitHub streak" align="right"/>
-  <img src="https://awesome-github-stats.azurewebsites.net/user-stats/KTARIQQ?theme=midnight-purple&hide_border=true" height="142" align="right" alt="Stats Card 1"/>
+    <img src="output/bonsai-growth.gif" width="150" alt="my git-bonsai" align="left"/>
+  <img src="https://streak-stats.demolab.com/?user=ktariqq&theme=midnight-purple&hide_border=true" height="147" alt="GitHub streak" align="right"/>
+    <img align="right" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ktariqq&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="150" alt="Top Languages" />
 
   <!-- <img src="https://github-readme-activity-graph.vercel.app/graph?username=ktariqq&theme=nightowl" height="147" align="left" /> -->
 
@@ -11,7 +11,6 @@
 
 <br clear="all" />
 <br>
-<img align="right" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ktariqq&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="147" alt="Top Languages" />
 
 <!-- Top languages -->
 <!-- <img align="right" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ktariqq&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="150" alt="Top Languages" /> -->
