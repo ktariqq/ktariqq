@@ -1,9 +1,7 @@
 
 <!-- Top two graphs -->
 <div>
-    <img src="output/bonsai-growth.gif" width="155" alt="my git-bonsai" align="right"/>
-  <img src="https://streak-stats.demolab.com/?user=ktariqq&theme=midnight-purple&hide_border=true" height="142" alt="GitHub streak" align="right"/>
-    <img align="right" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ktariqq&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="145" alt="Top Languages" />
+    <!-- <img align="right" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ktariqq&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="145" alt="Top Languages" /> -->
 
   <!-- <img src="https://github-readme-activity-graph.vercel.app/graph?username=ktariqq&theme=nightowl" height="147" align="left" /> -->
 
@@ -11,10 +9,11 @@
 
 <br clear="all" />
 <br>
-<img src="assets/header.svg" width="500" alt="Earth and space systems" align="right" />
-
+ <img src="https://streak-stats.demolab.com/?user=ktariqq&theme=midnight-purple&hide_border=true" height="150" alt="GitHub streak" align="right"/> 
+ <br clear="all" />
+ <br>
 <!-- Top languages -->
-<!-- <img align="right" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ktariqq&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="150" alt="Top Languages" /> -->
+<img align="right" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ktariqq&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="150" alt="Top Languages" /> 
 
 <!-- Skills -->
 <div align="left">
@@ -66,9 +65,11 @@
 
 </div>
 
-<!-- <br clear="all" />
+<br clear="all" />
 <br>
+
+<img src="output/bonsai-growth.gif" width="155" alt="my git-bonsai" align="right"/>
+
 <p align="center">
-    <img src="https://ssr-contributions-svg.vercel.app/_/ktariqq?chart=3dbar&flatten=1&weeks=34&animation=wave&format=svg&gap=0.6&animation_frequency=0.2&animation_amplitude=20&theme=purple" alt="Contribution Graph" height="200"/>
-    <img src="https://raw.githubusercontent.com/Mayur-Pagote/README_Design_Kit/main/public/Assets/Rabit%20Happy.gif" width="150" alt="Rabbit Happy"/>
-</p> -->
+<img src="assets/header.svg" width="500" alt="Earth and space systems" /></p>
+
