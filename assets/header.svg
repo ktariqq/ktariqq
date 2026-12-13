@@ -45,8 +45,8 @@
     <text x="735" y="144">       /_\</text>
   </g>
 
-  <text x="450" y="138" font-size="40" font-weight="bold" text-anchor="middle" textLength="560" lengthAdjust="spacingAndGlyphs" fill="url(#chrome)">EARTH + SPACE SYSTEMS</text>
-  <text x="450" y="170" font-size="15" text-anchor="middle" fill="#e9d5ff">embedded ✦ remote sensing ✦ AI ✦ creative tech</text>
+  <!-- <text x="450" y="138" font-size="40" font-weight="bold" text-anchor="middle" textLength="560" lengthAdjust="spacingAndGlyphs" fill="url(#chrome)">EARTH + SPACE SYSTEMS</text>
+  <text x="450" y="170" font-size="15" text-anchor="middle" fill="#e9d5ff">embedded ✦ remote sensing ✦ AI ✦ creative tech</text> -->
 
   <defs>
     <g id="land" font-size="11" xml:space="preserve" style="white-space:pre">
