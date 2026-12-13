@@ -5,7 +5,7 @@
  <br clear="all" />
  <br>
 <div align="right">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=ktariqq&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="200" alt="Top Languages"/><br/>
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=ktariqq&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="200" alt="Top Languages"/>
   <img src="output/bonsai-growth.gif" height="100" alt="my git-bonsai"/>
 </div>
 
