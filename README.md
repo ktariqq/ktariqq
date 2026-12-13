@@ -5,10 +5,8 @@
  <br clear="all" />
  <br>
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=ktariqq&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="150" alt="Top Languages" align="right"/>
-  <img src="output/bonsai-growth.gif" height="150" alt="my git-bonsai" align="right"/>
 
 <!-- Skills -->
-
 
 <b>Programming</b><br>
 <img src="https://img.shields.io/badge/Python-6A0DAD?style=for-the-badge&logo=python&logoColor=white"/>
@@ -53,6 +51,9 @@
 <img src="https://img.shields.io/badge/Redis-5B2C6F?style=for-the-badge&logo=redis&logoColor=white"/>
 <img src="https://img.shields.io/badge/Docker-4A235A?style=for-the-badge&logo=docker&logoColor=white"/>
 <img src="https://img.shields.io/badge/Git-7D3C98?style=for-the-badge&logo=git&logoColor=white"/>
-
+<div align="right">
+  <img src="output/bonsai-growth.gif" height="400" alt="my git-bonsai"/>
+  <img src="assets/footer.svg" height="40" alt=""/>
+</div>
 </div>
 
