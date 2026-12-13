@@ -1,8 +1,7 @@
 
 <!-- Top two graphs -->
 <div>
-  <img src="output/bonsai-growth.gif" width="120" alt="my git-bonsai" align="left"/>
-
+<img src="https://raw.githubusercontent.com/Mayur-Pagote/README_Design_Kit/main/public/Assets/Rabit%20Happy.gif" width="100" align="right" alt="Rabbit Happy"/>
   <img src="https://streak-stats.demolab.com/?user=ktariqq&theme=midnight-purple&hide_border=true" height="145" alt="GitHub streak" align="right"/>
   <img src="https://awesome-github-stats.azurewebsites.net/user-stats/KTARIQQ?theme=midnight-purple&hide_border=true" height="142" align="right" alt="Stats Card 1"/>
 
@@ -13,7 +12,9 @@
 <br clear="all" />
 <br>
 <img align="right" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ktariqq&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="147" alt="Top Languages" />
+<br>
 
+  <img src="output/bonsai-growth.gif" width="120" alt="my git-bonsai" align="left"/>
 
 
 <!-- Top languages -->
