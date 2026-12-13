@@ -54,7 +54,8 @@
 
 <div>
  <img src="output/bonsai-growth.gif" height="150" alt="my git-bonsai" align="right"/>
- <img src="assets/footer.svg" height="30" alt="footer" align=""left/>
+ <img src="assets/footer.svg" height="30" alt="footer" align=""right/>
 </div>
+
 </div>
 
