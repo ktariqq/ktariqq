@@ -4,7 +4,7 @@
  <img src="https://streak-stats.demolab.com/?user=ktariqq&theme=midnight-purple&hide_border=true" height="147" alt="GitHub streak" align="right"/> 
  <br clear="all" />
  <br>
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=ktariqq&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="200" alt="Top Languages" align="right"/>
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=ktariqq&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="150" alt="Top Languages" align="right"/>
   <img src="output/bonsai-growth.gif" height="150" alt="my git-bonsai" align="right"/>
 
 <!-- Skills -->
