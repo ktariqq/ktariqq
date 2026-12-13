@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" font-family="Menlo,Consolas,monospace">
+  <style>.t{animation:t 3s ease-in-out infinite}.d{animation-delay:-1.5s}@keyframes t{50%{opacity:.15}}</style>
+  <defs>
+    <pattern id="s" width="75" height="65" patternUnits="userSpaceOnUse">
+      <g fill="#e9d5ff"><circle cx="9" cy="14" r="1"/><circle cx="48" cy="33" r=".7"/><circle cx="66" cy="57" r="1.2"/></g>
+      <text x="22" y="55" font-size="9" fill="#a855f7">+</text>
+    </pattern>
+  </defs>
+  <rect width="220" height="220" rx="14" fill="#140a2e"/>
+  <rect width="220" height="220" rx="14" fill="url(#s)"/>
+  <g font-size="13" fill="#e9d5ff" xml:space="preserve" style="white-space:pre">
+    <text x="28" y="62">        _____</text>
+    <text x="28" y="78">     .-'     '-.</text>
+    <text x="28" y="94">    /  o    .   \</text>
+    <text x="28" y="110"> __|_____________|__</text>
+    <text x="28" y="126">(__|_____________|__)</text>
+    <text x="28" y="142">    \   .    O  /</text>
+    <text x="28" y="158">     '-._____.-'</text>
+  </g>
+  <text x="16" y="204" font-size="11" fill="#a855f7">fig.01 // orbit</text>
+  <path class="t" fill="#fff" d="M188 20Q188 34 202 34Q188 34 188 48Q188 34 174 34Q188 34 188 20Z"/>
+  <path class="t d" fill="#86efac" d="M30 22Q30 30 38 30Q30 30 30 38Q30 30 22 30Q30 30 30 22Z"/>
+  <rect x="1" y="1" width="218" height="218" rx="14" fill="none" stroke="#a855f7" stroke-width="2"/>
+</svg>
