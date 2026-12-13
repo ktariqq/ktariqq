@@ -68,6 +68,7 @@
 
 <br clear="all" />
 <br>
-<img src="https://raw.githubusercontent.com/Mayur-Pagote/README_Design_Kit/main/public/Assets/Rabit%20Happy.gif" width="200" align="right" alt="Rabbit Happy"/>
-
-![Contribution Graph](https://ssr-contributions-svg.vercel.app/_/Mayur-Pagote?chart=3dbar&flatten=1&weeks=34&animation=wave&format=svg&gap=0.6&animation_frequency=0.2&animation_amplitude=20&theme=pink)
+<p align="center">
+    <img src="https://ssr-contributions-svg.vercel.app/_/ktariqq?chart=3dbar&flatten=1&weeks=34&animation=wave&format=svg&gap=0.6&animation_frequency=0.2&animation_amplitude=20&theme=purple" alt="Contribution Graph" height="200"/>
+    <img src="https://raw.githubusercontent.com/Mayur-Pagote/README_Design_Kit/main/public/Assets/Rabit%20Happy.gif" width="150" alt="Rabbit Happy"/>
+</p>
