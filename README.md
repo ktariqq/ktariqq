@@ -1,12 +1,12 @@
 <div align="left">
  <img src="assets/header.svg" height="150" alt="Earth and space systems" />
-<img src="output/bonsai-growth.gif" height="150" alt="my git-bonsai"/>
 
  <img src="https://streak-stats.demolab.com/?user=ktariqq&theme=midnight-purple&hide_border=true" height="150" alt="GitHub streak" align="right"/> 
  <br clear="all" />
  <br>
 <!-- Top languages -->
 <img align="right" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ktariqq&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="150" alt="Top Languages" /> 
+<img src="output/bonsai-growth.gif" height="150" alt="my git-bonsai" align="right"/>
 
 <!-- Skills -->
 
