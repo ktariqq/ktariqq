@@ -1,14 +1,3 @@
-
-<!-- Top two graphs -->
-<div>
-    <!-- <img align="right" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ktariqq&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="145" alt="Top Languages" /> -->
-
-  <!-- <img src="https://github-readme-activity-graph.vercel.app/graph?username=ktariqq&theme=nightowl" height="147" align="left" /> -->
-
-</div>
-
-<br clear="all" />
-<br>
  <img src="https://streak-stats.demolab.com/?user=ktariqq&theme=midnight-purple&hide_border=true" height="150" alt="GitHub streak" align="right"/> 
  <br clear="all" />
  <br>
@@ -68,8 +57,8 @@
 <br clear="all" />
 <br>
 
-<img src="output/bonsai-growth.gif" width="155" alt="my git-bonsai" align="right"/>
+<img src="output/bonsai-growth.gif" height="150" alt="my git-bonsai" align="right"/>
 
 <p align="center">
-<img src="assets/header.svg" width="500" alt="Earth and space systems" /></p>
+<img src="assets/header.svg" height="150" alt="Earth and space systems" /></p>
 
