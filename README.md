@@ -1,7 +1,7 @@
 
 <!-- Top two graphs -->
 <div>
-    <img src="output/bonsai-growth.gif" width="170" alt="my git-bonsai" align="left"/>
+    <img src="output/bonsai-growth.gif" width="170" alt="my git-bonsai" align="right"/>
   <img src="https://streak-stats.demolab.com/?user=ktariqq&theme=midnight-purple&hide_border=true" height="142" alt="GitHub streak" align="right"/>
     <img align="right" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ktariqq&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="145" alt="Top Languages" />
 
