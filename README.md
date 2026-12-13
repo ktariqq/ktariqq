@@ -4,9 +4,7 @@
  <img src="https://streak-stats.demolab.com/?user=ktariqq&theme=midnight-purple&hide_border=true" height="147" alt="GitHub streak" align="right"/> 
  <br clear="all" />
  <br>
-<!-- Top languages -->
-<br clear="right" />
-<img align="right" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ktariqq&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="150" alt="Top Languages" /> 
+<img align="right" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ktariqq&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="200" alt="Top Languages" /> 
 
 
 <!-- Skills -->
@@ -46,9 +44,6 @@
 <img src="https://img.shields.io/badge/Google%20Earth%20Engine-5B2C6F?style=for-the-badge&logo=googleearthengine&logoColor=white"/>
 <img src="https://img.shields.io/badge/GeoLibre-4A235A?style=for-the-badge"/>
 
-<br clear="right" />
-<img src="output/bonsai-growth.gif" height="400" alt="my git-bonsai" align="right"/>
-
 <b>Backend & Infrastructure</b><br>
 <img src="https://img.shields.io/badge/FastAPI-6A0DAD?style=for-the-badge&logo=fastapi&logoColor=white"/>
 <img src="https://img.shields.io/badge/Spring%20Boot-5B2C6F?style=for-the-badge&logo=springboot&logoColor=white"/>
@@ -60,4 +55,5 @@
 <img src="https://img.shields.io/badge/Git-7D3C98?style=for-the-badge&logo=git&logoColor=white"/>
 
 </div>
+<img src="output/bonsai-growth.gif" height="400" alt="my git-bonsai" align="right"/>
 
