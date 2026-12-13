@@ -1,16 +1,19 @@
 
 <!-- Top two graphs -->
 <div>
-  <img src="output/bonsai-growth.gif" width="150" alt="my git-bonsai" align="right"/>
+  <img src="https://awesome-github-stats.azurewebsites.net/user-stats/KTARIQQ?theme=midnight-purple" height="130" align="left" alt="Stats Card 1"/>
+  <!-- <img src="output/bonsai-growth.gif" width="150" alt="my git-bonsai" align="right"/> -->
 
-  <img src="https://streak-stats.demolab.com/?user=ktariqq&theme=midnight-purple&hide_border=true" height="147" alt="GitHub streak" align="right"/>
+  <img src="https://streak-stats.demolab.com/?user=ktariqq&theme=midnight-purple&hide_border=true" height="130" alt="GitHub streak" align="right"/>
   <!-- <img src="https://github-readme-activity-graph.vercel.app/graph?username=ktariqq&theme=nightowl" height="147" align="left" /> -->
-  <img align="right" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ktariqq&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="150" alt="Top Languages" />
+  <img align="right" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ktariqq&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="130" alt="Top Languages" />
 
 </div>
 
 <br clear="all" />
 <br>
+  <img src="output/bonsai-growth.gif" width="200" alt="my git-bonsai" align="right"/>
+
 
 <!-- Top languages -->
 <!-- <img align="right" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ktariqq&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="150" alt="Top Languages" /> -->
@@ -67,5 +70,3 @@
 
 </div>
 
-
-![Rabbit Happy](https://raw.githubusercontent.com/Mayur-Pagote/README_Design_Kit/main/public/Assets/Rabit%20Happy.gif)
