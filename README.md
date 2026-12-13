@@ -52,10 +52,9 @@
 <img src="https://img.shields.io/badge/Docker-4A235A?style=for-the-badge&logo=docker&logoColor=white"/>
 <img src="https://img.shields.io/badge/Git-7D3C98?style=for-the-badge&logo=git&logoColor=white"/>
 
-<div>
- <img src="output/bonsai-growth.gif" height="80" alt="my git-bonsai" align="right"/>
- <img src="assets/footer.svg" height="30" alt="footer" align=""right/>
+<div align="right">
+  <img src="output/bonsai-growth.gif" height="80" alt="my git-bonsai"/>
+  <img src="assets/footer.svg" height="30" alt="footer"/>
 </div>
-
 </div>
 
