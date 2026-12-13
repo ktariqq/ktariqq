@@ -1,7 +1,7 @@
 
 <!-- Top two graphs -->
 <div>
-  <img src="output/bonsai-growth.gif" width="135" alt="my git-bonsai" align="left"/>
+  <img src="output/bonsai-growth.gif" width="130" alt="my git-bonsai" align="left"/>
 
   <img src="https://streak-stats.demolab.com/?user=ktariqq&theme=midnight-purple&hide_border=true" height="145" alt="GitHub streak" align="right"/>
   <img src="https://awesome-github-stats.azurewebsites.net/user-stats/KTARIQQ?theme=midnight-purple&hide_border=true" height="142" align="right" alt="Stats Card 1"/>
