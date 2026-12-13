@@ -13,6 +13,6 @@ jobs:
       - uses: egorthinks/git-bonsai@v1
         with:
           github-token: ${{ secrets.BONSAI_TOKEN }}
-          season: spring
+          season: winter
               
               
