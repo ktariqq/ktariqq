@@ -11,7 +11,6 @@
 
 <br clear="all" />
 <br>
-<img src="https://raw.githubusercontent.com/Mayur-Pagote/README_Design_Kit/main/public/Assets/Alien%20Monster.png" alt="Star" align="right"/ width="150">
 
 <!-- Top languages -->
 <!-- <img align="right" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ktariqq&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="150" alt="Top Languages" /> -->
@@ -69,3 +68,4 @@
 </div>
 
 
+![Rabbit Happy](https://raw.githubusercontent.com/Mayur-Pagote/README_Design_Kit/main/public/Assets/Rabit%20Happy.gif)
