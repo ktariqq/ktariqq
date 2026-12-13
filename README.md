@@ -6,7 +6,8 @@
  <br>
 <!-- Top languages -->
 <img align="right" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ktariqq&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="150" alt="Top Languages" /> 
-<br>
+<br></br>
+
 <img src="output/bonsai-growth.gif" height="400" alt="my git-bonsai" align="right"/>
 
 <!-- Skills -->
