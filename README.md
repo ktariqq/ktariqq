@@ -53,7 +53,7 @@
 <img src="https://img.shields.io/badge/Git-7D3C98?style=for-the-badge&logo=git&logoColor=white"/>
 
 <div>
- <img src="output/bonsai-growth.gif" height="70" alt="my git-bonsai" align="right"/>
+ <img src="output/bonsai-growth.gif" height="1500" alt="my git-bonsai" align="right"/>
  <img src="assets/footer.svg" height="50" alt="footer" align=""left/>
 </div>
 </div>
