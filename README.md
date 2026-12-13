@@ -1,3 +1,4 @@
+<div align="left">
  <img src="https://streak-stats.demolab.com/?user=ktariqq&theme=midnight-purple&hide_border=true" height="150" alt="GitHub streak" align="right"/> 
  <br clear="all" />
  <br>
@@ -5,7 +6,6 @@
 <img align="right" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ktariqq&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="150" alt="Top Languages" /> 
 
 <!-- Skills -->
-<div align="left">
 
 
 <b>Programming</b><br>
@@ -57,8 +57,8 @@
 <br clear="all" />
 <br>
 
-<img src="output/bonsai-growth.gif" height="150" alt="my git-bonsai" align="right"/>
-
 <p align="center">
-<img src="assets/header.svg" height="150" alt="Earth and space systems" /></p>
+<img src="assets/header.svg" height="150" alt="Earth and space systems" />
+<img src="output/bonsai-growth.gif" height="150" alt="my git-bonsai"/>
+</p>
 
