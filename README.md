@@ -1,7 +1,7 @@
 
 <!-- Top two graphs -->
 <div>
-    <img src="output/bonsai-growth.gif" width="150" alt="my git-bonsai" align="left"/>
+    <img src="output/bonsai-growth.gif" width="200" alt="my git-bonsai" align="left"/>
   <img src="https://streak-stats.demolab.com/?user=ktariqq&theme=midnight-purple&hide_border=true" height="147" alt="GitHub streak" align="right"/>
     <img align="right" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ktariqq&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="150" alt="Top Languages" />
 
@@ -65,9 +65,9 @@
 
 </div>
 
-<br clear="all" />
+<!-- <br clear="all" />
 <br>
 <p align="center">
     <img src="https://ssr-contributions-svg.vercel.app/_/ktariqq?chart=3dbar&flatten=1&weeks=34&animation=wave&format=svg&gap=0.6&animation_frequency=0.2&animation_amplitude=20&theme=purple" alt="Contribution Graph" height="200"/>
     <img src="https://raw.githubusercontent.com/Mayur-Pagote/README_Design_Kit/main/public/Assets/Rabit%20Happy.gif" width="150" alt="Rabbit Happy"/>
-</p>
+</p> -->
