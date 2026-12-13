@@ -5,9 +5,9 @@
  <br clear="all" />
  <br>
 <!-- Top languages -->
-<img align="right" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ktariqq&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="150" alt="Top Languages" /> 
 <br clear="right" />
-<img src="output/bonsai-growth.gif" height="400" alt="my git-bonsai" align="right"/>
+<img align="right" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ktariqq&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="150" alt="Top Languages" /> 
+
 
 <!-- Skills -->
 
@@ -45,6 +45,9 @@
 <img src="https://img.shields.io/badge/QGIS-6A0DAD?style=for-the-badge&logo=qgis&logoColor=white"/>
 <img src="https://img.shields.io/badge/Google%20Earth%20Engine-5B2C6F?style=for-the-badge&logo=googleearthengine&logoColor=white"/>
 <img src="https://img.shields.io/badge/GeoLibre-4A235A?style=for-the-badge"/>
+
+<br clear="right" />
+<img src="output/bonsai-growth.gif" height="400" alt="my git-bonsai" align="right"/>
 
 <b>Backend & Infrastructure</b><br>
 <img src="https://img.shields.io/badge/FastAPI-6A0DAD?style=for-the-badge&logo=fastapi&logoColor=white"/>
