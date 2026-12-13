@@ -1,4 +1,7 @@
 <div align="left">
+ <img src="assets/header.svg" height="150" alt="Earth and space systems" />
+<img src="output/bonsai-growth.gif" height="150" alt="my git-bonsai"/>
+
  <img src="https://streak-stats.demolab.com/?user=ktariqq&theme=midnight-purple&hide_border=true" height="150" alt="GitHub streak" align="right"/> 
  <br clear="all" />
  <br>
@@ -53,12 +56,4 @@
 <img src="https://img.shields.io/badge/Git-7D3C98?style=for-the-badge&logo=git&logoColor=white"/>
 
 </div>
-
-<br clear="all" />
-<br>
-
-<p align="center">
-<img src="assets/header.svg" height="150" alt="Earth and space systems" />
-<img src="output/bonsai-growth.gif" height="150" alt="my git-bonsai"/>
-</p>
 
